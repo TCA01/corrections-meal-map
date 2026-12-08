@@ -1,11 +1,11 @@
 {
-  "current_dataset_version": "20261114T123136688796+0900-ops-736fa999",
-  "days_since_success": 20,
-  "last_run": "2026-12-04T20:41:34.344544+09:00",
-  "last_run_status": "PARTIAL",
-  "last_successful_update": "2026-11-14T12:34:14.271192+09:00",
+  "current_dataset_version": "20261208T173248578805+0900-ops-917d8c50",
+  "days_since_success": 0,
+  "last_run": "2026-12-08T17:34:57.357179+09:00",
+  "last_run_status": "SUCCESS",
+  "last_successful_update": "2026-12-08T17:34:57.357179+09:00",
   "new_layout_items": 0,
   "open_review_items": 61,
-  "stale": true,
+  "stale": false,
   "status": "healthy"
 }

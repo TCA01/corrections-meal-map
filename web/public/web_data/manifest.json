@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "web_contract_version": "3B.1",
-  "dataset_version": "20261114T123136688796+0900-ops-736fa999",
-  "generated_at": "2026-11-14T12:33:41.322496+09:00",
+  "dataset_version": "20261208T173248578805+0900-ops-917d8c50",
+  "generated_at": "2026-12-08T17:34:32.124201+09:00",
   "institutions": [
     {
       "institution_id": "KR_CORR_ANYANG_PRISON",
@@ -821,7 +821,8 @@
           8,
           9,
           10,
-          11
+          11,
+          12
         ]
       }
     },
@@ -966,10 +967,10 @@
   "stats": {
     "total_institutions": 55,
     "collected_institutions": 32,
-    "structured_documents": 573,
-    "total_meal_records": 52227,
-    "institution_month_files": 572,
-    "last_updated": "2026-11-14T12:33:41.322496+09:00",
+    "structured_documents": 574,
+    "total_meal_records": 52320,
+    "institution_month_files": 573,
+    "last_updated": "2026-12-08T17:34:32.124201+09:00",
     "data_scope": "excel_ready_only"
   }
 }
